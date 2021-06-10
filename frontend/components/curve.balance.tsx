@@ -46,11 +46,13 @@ const CurveBalance = () => {
       account ? account.address : "",
       setCurveTokenBalance
     );
-
+  handleClick();
   return (
     <>
-      <button onClick={handleClick}>Get curve Token Balance</button>
-      <p>3CRV Balance: {curveTokenBalance}</p>
+      <div className="column-wrap">
+        <p className="value">{curveTokenBalance} 3CRV</p>
+        <button onClick={handleClick}>Get curve Token Balance</button>
+      </div>
     </>
   );
 };

@@ -47,11 +47,14 @@ const UadBalance = () => {
 
   const handleClick = async () =>
     _getTokenBalance(provider, account ? account.address : "", setTokenBalance);
-
+  handleClick();
+  console.log("-------", account.address, tokenBalance);
   return (
     <>
-      <button onClick={handleClick}>Get uAD Token Balance</button>
-      <p>uAD Balance: {tokenBalance}</p>
+      <div className="column-wrap">
+        <p className="value">{tokenBalance} uAD</p>
+        <button onClick={handleClick}>Get uAD Token Balance</button>
+      </div>
     </>
   );
 };
