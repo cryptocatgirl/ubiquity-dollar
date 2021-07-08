@@ -1,18 +1,8 @@
 import { ethers, BigNumber } from "ethers";
-
 import { useEffect, useState } from "react";
 import { ADDRESS, Contracts } from "../src/contracts";
 import { useConnectedContext } from "./context/connected";
-
-const formatMwei = (n: BigNumber, round = 1e5): string => {
-  return (
-    Math.round(+ethers.utils.formatUnits(n, "mwei") * round) / round
-  ).toString();
-};
-
-const formatEther = (n: BigNumber, round = 1e5): string => {
-  return (Math.round(+ethers.utils.formatEther(n) * round) / round).toString();
-};
+import { formatEther, formatMwei } from "../utils/format";
 
 type State = null | PriceMonitorProps;
 type PriceMonitorProps = {
@@ -94,8 +84,12 @@ const PriceMonitorContainer = () => {
 
 const PriceMonitor = (props: PriceMonitorProps) => {
   return (
-    <div className="!block !mx-0 !py-8 text-white text-opacity-50 tracking-wide">
-      <div className="text-center uppercase mb-8 tracking-3px text-14px">
+    <div
+      border="1 solid white/10"
+      text="white/50"
+      className="!block !mx-0 !py-8 tracking-wide bg-blur rounded-md"
+    >
+      <div className="text-center uppercase mb-8 tracking-widest text-sm">
         Price monitor
       </div>
       <div className="max-w-screen-md mx-auto mb-4">
