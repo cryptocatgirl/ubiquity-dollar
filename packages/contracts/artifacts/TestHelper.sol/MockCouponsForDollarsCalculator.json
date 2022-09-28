@@ -1,0 +1,2379 @@
+{
+  "abi": [
+    {
+      "inputs": [],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "dollarsToBurn",
+          "type": "uint256"
+        }
+      ],
+      "name": "getCouponAmount",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "bytecode": {
+    "object": "0x6080604052348015600f57600080fd5b50609b8061001e6000396000f3fe6080604052348015600f57600080fd5b506004361060285760003560e01c80639172dd2314602d575b600080fd5b603b6038366004604d565b90565b60405190815260200160405180910390f35b600060208284031215605e57600080fd5b503591905056fea26469706673582212207fcd1e99ea23116c67b78c78f64e6ba10b64da3b5dcc2fa6a0e1e7bc3e9cfc3f64736f6c63430008090033",
+    "sourceMap": "612:189:64:-:0;;;659:17;;;;;;;;;;612:189;;;;;;",
+    "linkReferences": {}
+  },
+  "deployedBytecode": {
+    "object": "0x6080604052348015600f57600080fd5b506004361060285760003560e01c80639172dd2314602d575b600080fd5b603b6038366004604d565b90565b60405190815260200160405180910390f35b600060208284031215605e57600080fd5b503591905056fea26469706673582212207fcd1e99ea23116c67b78c78f64e6ba10b64da3b5dcc2fa6a0e1e7bc3e9cfc3f64736f6c63430008090033",
+    "sourceMap": "612:189:64:-:0;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;682:117;;;;;;:::i;:::-;779:13;682:117;;;;345:25:65;;;333:2;318:18;682:117:64;;;;;;;14:180:65;73:6;126:2;114:9;105:7;101:23;97:32;94:52;;;142:1;139;132:12;94:52;-1:-1:-1;165:23:65;;14:180;-1:-1:-1;14:180:65:o",
+    "linkReferences": {}
+  },
+  "methodIdentifiers": {
+    "getCouponAmount(uint256)": "9172dd23"
+  },
+  "ast": {
+    "absolutePath": "test/helpers/TestHelper.sol",
+    "id": 41922,
+    "exportedSymbols": {
+      "CouponsForDollarsCalculator": [
+        29128
+      ],
+      "DSTest": [
+        1786
+      ],
+      "MockCouponsForDollarsCalculator": [
+        41770
+      ],
+      "MockDebtCoupon": [
+        39420
+      ],
+      "MockTWAPOracle": [
+        39507
+      ],
+      "MockuADToken": [
+        39568
+      ],
+      "Script": [
+        2049
+      ],
+      "StdStorage": [
+        5077
+      ],
+      "Test": [
+        4979
+      ],
+      "TestHelper": [
+        41921
+      ],
+      "UbiquityAlgorithmicDollarManager": [
+        32646
+      ],
+      "UbiquityGovernance": [
+        32698
+      ],
+      "Vm": [
+        7030
+      ],
+      "console": [
+        15094
+      ],
+      "console2": [
+        23158
+      ],
+      "stdError": [
+        5049
+      ],
+      "stdJson": [
+        2409
+      ],
+      "stdMath": [
+        6318
+      ],
+      "stdStorage": [
+        6179
+      ]
+    },
+    "nodeType": "SourceUnit",
+    "src": "32:2120:64",
+    "nodes": [
+      {
+        "id": 41741,
+        "nodeType": "PragmaDirective",
+        "src": "32:23:64",
+        "literals": [
+          "solidity",
+          "^",
+          "0.8",
+          ".3"
+        ]
+      },
+      {
+        "id": 41743,
+        "nodeType": "ImportDirective",
+        "src": "57:103:64",
+        "absolutePath": "src/dollar/UbiquityAlgorithmicDollarManager.sol",
+        "file": "../../src/dollar/UbiquityAlgorithmicDollarManager.sol",
+        "nameLocation": "-1:-1:-1",
+        "scope": 41922,
+        "sourceUnit": 32647,
+        "symbolAliases": [
+          {
+            "foreign": {
+              "id": 41742,
+              "name": "UbiquityAlgorithmicDollarManager",
+              "nodeType": "Identifier",
+              "overloadedDeclarations": [],
+              "src": "65:32:64",
+              "typeDescriptions": {}
+            },
+            "nameLocation": "-1:-1:-1"
+          }
+        ],
+        "unitAlias": ""
+      },
+      {
+        "id": 41745,
+        "nodeType": "ImportDirective",
+        "src": "161:75:64",
+        "absolutePath": "src/dollar/UbiquityGovernance.sol",
+        "file": "../../src/dollar/UbiquityGovernance.sol",
+        "nameLocation": "-1:-1:-1",
+        "scope": 41922,
+        "sourceUnit": 32699,
+        "symbolAliases": [
+          {
+            "foreign": {
+              "id": 41744,
+              "name": "UbiquityGovernance",
+              "nodeType": "Identifier",
+              "overloadedDeclarations": [],
+              "src": "169:18:64",
+              "typeDescriptions": {}
+            },
+            "nameLocation": "-1:-1:-1"
+          }
+        ],
+        "unitAlias": ""
+      },
+      {
+        "id": 41747,
+        "nodeType": "ImportDirective",
+        "src": "237:93:64",
+        "absolutePath": "src/dollar/CouponsForDollarsCalculator.sol",
+        "file": "../../src/dollar/CouponsForDollarsCalculator.sol",
+        "nameLocation": "-1:-1:-1",
+        "scope": 41922,
+        "sourceUnit": 29129,
+        "symbolAliases": [
+          {
+            "foreign": {
+              "id": 41746,
+              "name": "CouponsForDollarsCalculator",
+              "nodeType": "Identifier",
+              "overloadedDeclarations": [],
+              "src": "245:27:64",
+              "typeDescriptions": {}
+            },
+            "nameLocation": "-1:-1:-1"
+          }
+        ],
+        "unitAlias": ""
+      },
+      {
+        "id": 41749,
+        "nodeType": "ImportDirective",
+        "src": "331:73:64",
+        "absolutePath": "src/dollar/mocks/MockDebtCoupon.sol",
+        "file": "../../src/dollar/mocks/MockDebtCoupon.sol",
+        "nameLocation": "-1:-1:-1",
+        "scope": 41922,
+        "sourceUnit": 39421,
+        "symbolAliases": [
+          {
+            "foreign": {
+              "id": 41748,
+              "name": "MockDebtCoupon",
+              "nodeType": "Identifier",
+              "overloadedDeclarations": [],
+              "src": "339:14:64",
+              "typeDescriptions": {}
+            },
+            "nameLocation": "-1:-1:-1"
+          }
+        ],
+        "unitAlias": ""
+      },
+      {
+        "id": 41751,
+        "nodeType": "ImportDirective",
+        "src": "405:69:64",
+        "absolutePath": "src/dollar/mocks/MockuADToken.sol",
+        "file": "../../src/dollar/mocks/MockuADToken.sol",
+        "nameLocation": "-1:-1:-1",
+        "scope": 41922,
+        "sourceUnit": 39569,
+        "symbolAliases": [
+          {
+            "foreign": {
+              "id": 41750,
+              "name": "MockuADToken",
+              "nodeType": "Identifier",
+              "overloadedDeclarations": [],
+              "src": "413:12:64",
+              "typeDescriptions": {}
+            },
+            "nameLocation": "-1:-1:-1"
+          }
+        ],
+        "unitAlias": ""
+      },
+      {
+        "id": 41753,
+        "nodeType": "ImportDirective",
+        "src": "475:73:64",
+        "absolutePath": "src/dollar/mocks/MockTWAPOracle.sol",
+        "file": "../../src/dollar/mocks/MockTWAPOracle.sol",
+        "nameLocation": "-1:-1:-1",
+        "scope": 41922,
+        "sourceUnit": 39508,
+        "symbolAliases": [
+          {
+            "foreign": {
+              "id": 41752,
+              "name": "MockTWAPOracle",
+              "nodeType": "Identifier",
+              "overloadedDeclarations": [],
+              "src": "483:14:64",
+              "typeDescriptions": {}
+            },
+            "nameLocation": "-1:-1:-1"
+          }
+        ],
+        "unitAlias": ""
+      },
+      {
+        "id": 41754,
+        "nodeType": "ImportDirective",
+        "src": "550:28:64",
+        "absolutePath": "lib/forge-std/src/Test.sol",
+        "file": "forge-std/Test.sol",
+        "nameLocation": "-1:-1:-1",
+        "scope": 41922,
+        "sourceUnit": 6319,
+        "symbolAliases": [],
+        "unitAlias": ""
+      },
+      {
+        "id": 41755,
+        "nodeType": "ImportDirective",
+        "src": "579:31:64",
+        "absolutePath": "lib/forge-std/src/console.sol",
+        "file": "forge-std/console.sol",
+        "nameLocation": "-1:-1:-1",
+        "scope": 41922,
+        "sourceUnit": 15095,
+        "symbolAliases": [],
+        "unitAlias": ""
+      },
+      {
+        "id": 41770,
+        "nodeType": "ContractDefinition",
+        "src": "612:189:64",
+        "nodes": [
+          {
+            "id": 41759,
+            "nodeType": "FunctionDefinition",
+            "src": "659:17:64",
+            "body": {
+              "id": 41758,
+              "nodeType": "Block",
+              "src": "674:2:64",
+              "statements": []
+            },
+            "implemented": true,
+            "kind": "constructor",
+            "modifiers": [],
+            "name": "",
+            "nameLocation": "-1:-1:-1",
+            "parameters": {
+              "id": 41756,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "671:2:64"
+            },
+            "returnParameters": {
+              "id": 41757,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "674:0:64"
+            },
+            "scope": 41770,
+            "stateMutability": "nonpayable",
+            "virtual": false,
+            "visibility": "public"
+          },
+          {
+            "id": 41769,
+            "nodeType": "FunctionDefinition",
+            "src": "682:117:64",
+            "body": {
+              "id": 41768,
+              "nodeType": "Block",
+              "src": "762:37:64",
+              "statements": [
+                {
+                  "expression": {
+                    "id": 41766,
+                    "name": "dollarsToBurn",
+                    "nodeType": "Identifier",
+                    "overloadedDeclarations": [],
+                    "referencedDeclaration": 41761,
+                    "src": "779:13:64",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_uint256",
+                      "typeString": "uint256"
+                    }
+                  },
+                  "functionReturnParameters": 41765,
+                  "id": 41767,
+                  "nodeType": "Return",
+                  "src": "772:20:64"
+                }
+              ]
+            },
+            "functionSelector": "9172dd23",
+            "implemented": true,
+            "kind": "function",
+            "modifiers": [],
+            "name": "getCouponAmount",
+            "nameLocation": "691:15:64",
+            "parameters": {
+              "id": 41762,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 41761,
+                  "mutability": "mutable",
+                  "name": "dollarsToBurn",
+                  "nameLocation": "715:13:64",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 41769,
+                  "src": "707:21:64",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_uint256",
+                    "typeString": "uint256"
+                  },
+                  "typeName": {
+                    "id": 41760,
+                    "name": "uint256",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "707:7:64",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_uint256",
+                      "typeString": "uint256"
+                    }
+                  },
+                  "visibility": "internal"
+                }
+              ],
+              "src": "706:23:64"
+            },
+            "returnParameters": {
+              "id": 41765,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 41764,
+                  "mutability": "mutable",
+                  "name": "",
+                  "nameLocation": "-1:-1:-1",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 41769,
+                  "src": "753:7:64",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_uint256",
+                    "typeString": "uint256"
+                  },
+                  "typeName": {
+                    "id": 41763,
+                    "name": "uint256",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "753:7:64",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_uint256",
+                      "typeString": "uint256"
+                    }
+                  },
+                  "visibility": "internal"
+                }
+              ],
+              "src": "752:9:64"
+            },
+            "scope": 41770,
+            "stateMutability": "view",
+            "virtual": false,
+            "visibility": "external"
+          }
+        ],
+        "abstract": false,
+        "baseContracts": [],
+        "canonicalName": "MockCouponsForDollarsCalculator",
+        "contractDependencies": [],
+        "contractKind": "contract",
+        "fullyImplemented": true,
+        "linearizedBaseContracts": [
+          41770
+        ],
+        "name": "MockCouponsForDollarsCalculator",
+        "nameLocation": "621:31:64",
+        "scope": 41922,
+        "usedErrors": []
+      },
+      {
+        "id": 41921,
+        "nodeType": "ContractDefinition",
+        "src": "803:1348:64",
+        "nodes": [
+          {
+            "id": 41778,
+            "nodeType": "VariableDeclaration",
+            "src": "846:49:64",
+            "constant": true,
+            "functionSelector": "bf53253b",
+            "mutability": "constant",
+            "name": "NATIVE_ASSET",
+            "nameLocation": "870:12:64",
+            "scope": 41921,
+            "stateVariable": true,
+            "storageLocation": "default",
+            "typeDescriptions": {
+              "typeIdentifier": "t_address",
+              "typeString": "address"
+            },
+            "typeName": {
+              "id": 41773,
+              "name": "address",
+              "nodeType": "ElementaryTypeName",
+              "src": "846:7:64",
+              "stateMutability": "nonpayable",
+              "typeDescriptions": {
+                "typeIdentifier": "t_address",
+                "typeString": "address"
+              }
+            },
+            "value": {
+              "arguments": [
+                {
+                  "hexValue": "30",
+                  "id": 41776,
+                  "isConstant": false,
+                  "isLValue": false,
+                  "isPure": true,
+                  "kind": "number",
+                  "lValueRequested": false,
+                  "nodeType": "Literal",
+                  "src": "893:1:64",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_rational_0_by_1",
+                    "typeString": "int_const 0"
+                  },
+                  "value": "0"
+                }
+              ],
+              "expression": {
+                "argumentTypes": [
+                  {
+                    "typeIdentifier": "t_rational_0_by_1",
+                    "typeString": "int_const 0"
+                  }
+                ],
+                "id": 41775,
+                "isConstant": false,
+                "isLValue": false,
+                "isPure": true,
+                "lValueRequested": false,
+                "nodeType": "ElementaryTypeNameExpression",
+                "src": "885:7:64",
+                "typeDescriptions": {
+                  "typeIdentifier": "t_type$_t_address_$",
+                  "typeString": "type(address)"
+                },
+                "typeName": {
+                  "id": 41774,
+                  "name": "address",
+                  "nodeType": "ElementaryTypeName",
+                  "src": "885:7:64",
+                  "typeDescriptions": {}
+                }
+              },
+              "id": 41777,
+              "isConstant": false,
+              "isLValue": false,
+              "isPure": true,
+              "kind": "typeConversion",
+              "lValueRequested": false,
+              "names": [],
+              "nodeType": "FunctionCall",
+              "src": "885:10:64",
+              "tryCall": false,
+              "typeDescriptions": {
+                "typeIdentifier": "t_address",
+                "typeString": "address"
+              }
+            },
+            "visibility": "public"
+          },
+          {
+            "id": 41784,
+            "nodeType": "VariableDeclaration",
+            "src": "902:40:64",
+            "constant": false,
+            "functionSelector": "f851a440",
+            "mutability": "mutable",
+            "name": "admin",
+            "nameLocation": "917:5:64",
+            "scope": 41921,
+            "stateVariable": true,
+            "storageLocation": "default",
+            "typeDescriptions": {
+              "typeIdentifier": "t_address",
+              "typeString": "address"
+            },
+            "typeName": {
+              "id": 41779,
+              "name": "address",
+              "nodeType": "ElementaryTypeName",
+              "src": "902:7:64",
+              "stateMutability": "nonpayable",
+              "typeDescriptions": {
+                "typeIdentifier": "t_address",
+                "typeString": "address"
+              }
+            },
+            "value": {
+              "arguments": [
+                {
+                  "hexValue": "3078313233616263",
+                  "id": 41782,
+                  "isConstant": false,
+                  "isLValue": false,
+                  "isPure": true,
+                  "kind": "number",
+                  "lValueRequested": false,
+                  "nodeType": "Literal",
+                  "src": "933:8:64",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_rational_1194684_by_1",
+                    "typeString": "int_const 1194684"
+                  },
+                  "value": "0x123abc"
+                }
+              ],
+              "expression": {
+                "argumentTypes": [
+                  {
+                    "typeIdentifier": "t_rational_1194684_by_1",
+                    "typeString": "int_const 1194684"
+                  }
+                ],
+                "id": 41781,
+                "isConstant": false,
+                "isLValue": false,
+                "isPure": true,
+                "lValueRequested": false,
+                "nodeType": "ElementaryTypeNameExpression",
+                "src": "925:7:64",
+                "typeDescriptions": {
+                  "typeIdentifier": "t_type$_t_address_$",
+                  "typeString": "type(address)"
+                },
+                "typeName": {
+                  "id": 41780,
+                  "name": "address",
+                  "nodeType": "ElementaryTypeName",
+                  "src": "925:7:64",
+                  "typeDescriptions": {}
+                }
+              },
+              "id": 41783,
+              "isConstant": false,
+              "isLValue": false,
+              "isPure": true,
+              "kind": "typeConversion",
+              "lValueRequested": false,
+              "names": [],
+              "nodeType": "FunctionCall",
+              "src": "925:17:64",
+              "tryCall": false,
+              "typeDescriptions": {
+                "typeIdentifier": "t_address",
+                "typeString": "address"
+              }
+            },
+            "visibility": "public"
+          },
+          {
+            "id": 41920,
+            "nodeType": "FunctionDefinition",
+            "src": "949:1200:64",
+            "body": {
+              "id": 41919,
+              "nodeType": "Block",
+              "src": "1032:1117:64",
+              "statements": [
+                {
+                  "assignments": [
+                    41791
+                  ],
+                  "declarations": [
+                    {
+                      "constant": false,
+                      "id": 41791,
+                      "mutability": "mutable",
+                      "name": "_manager",
+                      "nameLocation": "1075:8:64",
+                      "nodeType": "VariableDeclaration",
+                      "scope": 41919,
+                      "src": "1042:41:64",
+                      "stateVariable": false,
+                      "storageLocation": "default",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_contract$_UbiquityAlgorithmicDollarManager_$32646",
+                        "typeString": "contract UbiquityAlgorithmicDollarManager"
+                      },
+                      "typeName": {
+                        "id": 41790,
+                        "nodeType": "UserDefinedTypeName",
+                        "pathNode": {
+                          "id": 41789,
+                          "name": "UbiquityAlgorithmicDollarManager",
+                          "nodeType": "IdentifierPath",
+                          "referencedDeclaration": 32646,
+                          "src": "1042:32:64"
+                        },
+                        "referencedDeclaration": 32646,
+                        "src": "1042:32:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_UbiquityAlgorithmicDollarManager_$32646",
+                          "typeString": "contract UbiquityAlgorithmicDollarManager"
+                        }
+                      },
+                      "visibility": "internal"
+                    }
+                  ],
+                  "id": 41797,
+                  "initialValue": {
+                    "arguments": [
+                      {
+                        "id": 41795,
+                        "name": "admin",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 41784,
+                        "src": "1123:5:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      ],
+                      "id": 41794,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "lValueRequested": false,
+                      "nodeType": "NewExpression",
+                      "src": "1086:36:64",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_creation_nonpayable$_t_address_$returns$_t_contract$_UbiquityAlgorithmicDollarManager_$32646_$",
+                        "typeString": "function (address) returns (contract UbiquityAlgorithmicDollarManager)"
+                      },
+                      "typeName": {
+                        "id": 41793,
+                        "nodeType": "UserDefinedTypeName",
+                        "pathNode": {
+                          "id": 41792,
+                          "name": "UbiquityAlgorithmicDollarManager",
+                          "nodeType": "IdentifierPath",
+                          "referencedDeclaration": 32646,
+                          "src": "1090:32:64"
+                        },
+                        "referencedDeclaration": 32646,
+                        "src": "1090:32:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_UbiquityAlgorithmicDollarManager_$32646",
+                          "typeString": "contract UbiquityAlgorithmicDollarManager"
+                        }
+                      }
+                    },
+                    "id": 41796,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "1086:43:64",
+                    "tryCall": false,
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_contract$_UbiquityAlgorithmicDollarManager_$32646",
+                      "typeString": "contract UbiquityAlgorithmicDollarManager"
+                    }
+                  },
+                  "nodeType": "VariableDeclarationStatement",
+                  "src": "1042:87:64"
+                },
+                {
+                  "expression": {
+                    "arguments": [
+                      {
+                        "id": 41801,
+                        "name": "admin",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 41784,
+                        "src": "1154:5:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      ],
+                      "expression": {
+                        "id": 41798,
+                        "name": "vm",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 1817,
+                        "src": "1140:2:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_Vm_$7030",
+                          "typeString": "contract Vm"
+                        }
+                      },
+                      "id": 41800,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "lValueRequested": false,
+                      "memberName": "startPrank",
+                      "nodeType": "MemberAccess",
+                      "referencedDeclaration": 6548,
+                      "src": "1140:13:64",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_external_nonpayable$_t_address_$returns$__$",
+                        "typeString": "function (address) external"
+                      }
+                    },
+                    "id": 41802,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "1140:20:64",
+                    "tryCall": false,
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_tuple$__$",
+                      "typeString": "tuple()"
+                    }
+                  },
+                  "id": 41803,
+                  "nodeType": "ExpressionStatement",
+                  "src": "1140:20:64"
+                },
+                {
+                  "assignments": [
+                    41806
+                  ],
+                  "declarations": [
+                    {
+                      "constant": false,
+                      "id": 41806,
+                      "mutability": "mutable",
+                      "name": "_debtCoupon",
+                      "nameLocation": "1214:11:64",
+                      "nodeType": "VariableDeclaration",
+                      "scope": 41919,
+                      "src": "1199:26:64",
+                      "stateVariable": false,
+                      "storageLocation": "default",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_contract$_MockDebtCoupon_$39420",
+                        "typeString": "contract MockDebtCoupon"
+                      },
+                      "typeName": {
+                        "id": 41805,
+                        "nodeType": "UserDefinedTypeName",
+                        "pathNode": {
+                          "id": 41804,
+                          "name": "MockDebtCoupon",
+                          "nodeType": "IdentifierPath",
+                          "referencedDeclaration": 39420,
+                          "src": "1199:14:64"
+                        },
+                        "referencedDeclaration": 39420,
+                        "src": "1199:14:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_MockDebtCoupon_$39420",
+                          "typeString": "contract MockDebtCoupon"
+                        }
+                      },
+                      "visibility": "internal"
+                    }
+                  ],
+                  "id": 41812,
+                  "initialValue": {
+                    "arguments": [
+                      {
+                        "hexValue": "313030",
+                        "id": 41810,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "kind": "number",
+                        "lValueRequested": false,
+                        "nodeType": "Literal",
+                        "src": "1247:3:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_rational_100_by_1",
+                          "typeString": "int_const 100"
+                        },
+                        "value": "100"
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_rational_100_by_1",
+                          "typeString": "int_const 100"
+                        }
+                      ],
+                      "id": 41809,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "lValueRequested": false,
+                      "nodeType": "NewExpression",
+                      "src": "1228:18:64",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_creation_nonpayable$_t_uint256_$returns$_t_contract$_MockDebtCoupon_$39420_$",
+                        "typeString": "function (uint256) returns (contract MockDebtCoupon)"
+                      },
+                      "typeName": {
+                        "id": 41808,
+                        "nodeType": "UserDefinedTypeName",
+                        "pathNode": {
+                          "id": 41807,
+                          "name": "MockDebtCoupon",
+                          "nodeType": "IdentifierPath",
+                          "referencedDeclaration": 39420,
+                          "src": "1232:14:64"
+                        },
+                        "referencedDeclaration": 39420,
+                        "src": "1232:14:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_MockDebtCoupon_$39420",
+                          "typeString": "contract MockDebtCoupon"
+                        }
+                      }
+                    },
+                    "id": 41811,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "1228:23:64",
+                    "tryCall": false,
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_contract$_MockDebtCoupon_$39420",
+                      "typeString": "contract MockDebtCoupon"
+                    }
+                  },
+                  "nodeType": "VariableDeclarationStatement",
+                  "src": "1199:52:64"
+                },
+                {
+                  "expression": {
+                    "arguments": [
+                      {
+                        "arguments": [
+                          {
+                            "id": 41818,
+                            "name": "_debtCoupon",
+                            "nodeType": "Identifier",
+                            "overloadedDeclarations": [],
+                            "referencedDeclaration": 41806,
+                            "src": "1299:11:64",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_contract$_MockDebtCoupon_$39420",
+                              "typeString": "contract MockDebtCoupon"
+                            }
+                          }
+                        ],
+                        "expression": {
+                          "argumentTypes": [
+                            {
+                              "typeIdentifier": "t_contract$_MockDebtCoupon_$39420",
+                              "typeString": "contract MockDebtCoupon"
+                            }
+                          ],
+                          "id": 41817,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "lValueRequested": false,
+                          "nodeType": "ElementaryTypeNameExpression",
+                          "src": "1291:7:64",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_type$_t_address_$",
+                            "typeString": "type(address)"
+                          },
+                          "typeName": {
+                            "id": 41816,
+                            "name": "address",
+                            "nodeType": "ElementaryTypeName",
+                            "src": "1291:7:64",
+                            "typeDescriptions": {}
+                          }
+                        },
+                        "id": 41819,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": false,
+                        "kind": "typeConversion",
+                        "lValueRequested": false,
+                        "names": [],
+                        "nodeType": "FunctionCall",
+                        "src": "1291:20:64",
+                        "tryCall": false,
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      ],
+                      "expression": {
+                        "id": 41813,
+                        "name": "_manager",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 41791,
+                        "src": "1261:8:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_UbiquityAlgorithmicDollarManager_$32646",
+                          "typeString": "contract UbiquityAlgorithmicDollarManager"
+                        }
+                      },
+                      "id": 41815,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "lValueRequested": false,
+                      "memberName": "setDebtCouponAddress",
+                      "nodeType": "MemberAccess",
+                      "referencedDeclaration": 32293,
+                      "src": "1261:29:64",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_external_nonpayable$_t_address_$returns$__$",
+                        "typeString": "function (address) external"
+                      }
+                    },
+                    "id": 41820,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "1261:51:64",
+                    "tryCall": false,
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_tuple$__$",
+                      "typeString": "tuple()"
+                    }
+                  },
+                  "id": 41821,
+                  "nodeType": "ExpressionStatement",
+                  "src": "1261:51:64"
+                },
+                {
+                  "assignments": [
+                    41824
+                  ],
+                  "declarations": [
+                    {
+                      "constant": false,
+                      "id": 41824,
+                      "mutability": "mutable",
+                      "name": "_uAD",
+                      "nameLocation": "1364:4:64",
+                      "nodeType": "VariableDeclaration",
+                      "scope": 41919,
+                      "src": "1351:17:64",
+                      "stateVariable": false,
+                      "storageLocation": "default",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_contract$_MockuADToken_$39568",
+                        "typeString": "contract MockuADToken"
+                      },
+                      "typeName": {
+                        "id": 41823,
+                        "nodeType": "UserDefinedTypeName",
+                        "pathNode": {
+                          "id": 41822,
+                          "name": "MockuADToken",
+                          "nodeType": "IdentifierPath",
+                          "referencedDeclaration": 39568,
+                          "src": "1351:12:64"
+                        },
+                        "referencedDeclaration": 39568,
+                        "src": "1351:12:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_MockuADToken_$39568",
+                          "typeString": "contract MockuADToken"
+                        }
+                      },
+                      "visibility": "internal"
+                    }
+                  ],
+                  "id": 41830,
+                  "initialValue": {
+                    "arguments": [
+                      {
+                        "hexValue": "3130303030653138",
+                        "id": 41828,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "kind": "number",
+                        "lValueRequested": false,
+                        "nodeType": "Literal",
+                        "src": "1388:8:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_rational_10000000000000000000000_by_1",
+                          "typeString": "int_const 10000000000000000000000"
+                        },
+                        "value": "10000e18"
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_rational_10000000000000000000000_by_1",
+                          "typeString": "int_const 10000000000000000000000"
+                        }
+                      ],
+                      "id": 41827,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "lValueRequested": false,
+                      "nodeType": "NewExpression",
+                      "src": "1371:16:64",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_creation_nonpayable$_t_uint256_$returns$_t_contract$_MockuADToken_$39568_$",
+                        "typeString": "function (uint256) returns (contract MockuADToken)"
+                      },
+                      "typeName": {
+                        "id": 41826,
+                        "nodeType": "UserDefinedTypeName",
+                        "pathNode": {
+                          "id": 41825,
+                          "name": "MockuADToken",
+                          "nodeType": "IdentifierPath",
+                          "referencedDeclaration": 39568,
+                          "src": "1375:12:64"
+                        },
+                        "referencedDeclaration": 39568,
+                        "src": "1375:12:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_MockuADToken_$39568",
+                          "typeString": "contract MockuADToken"
+                        }
+                      }
+                    },
+                    "id": 41829,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "1371:26:64",
+                    "tryCall": false,
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_contract$_MockuADToken_$39568",
+                      "typeString": "contract MockuADToken"
+                    }
+                  },
+                  "nodeType": "VariableDeclarationStatement",
+                  "src": "1351:46:64"
+                },
+                {
+                  "expression": {
+                    "arguments": [
+                      {
+                        "arguments": [
+                          {
+                            "id": 41836,
+                            "name": "_uAD",
+                            "nodeType": "Identifier",
+                            "overloadedDeclarations": [],
+                            "referencedDeclaration": 41824,
+                            "src": "1446:4:64",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_contract$_MockuADToken_$39568",
+                              "typeString": "contract MockuADToken"
+                            }
+                          }
+                        ],
+                        "expression": {
+                          "argumentTypes": [
+                            {
+                              "typeIdentifier": "t_contract$_MockuADToken_$39568",
+                              "typeString": "contract MockuADToken"
+                            }
+                          ],
+                          "id": 41835,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "lValueRequested": false,
+                          "nodeType": "ElementaryTypeNameExpression",
+                          "src": "1438:7:64",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_type$_t_address_$",
+                            "typeString": "type(address)"
+                          },
+                          "typeName": {
+                            "id": 41834,
+                            "name": "address",
+                            "nodeType": "ElementaryTypeName",
+                            "src": "1438:7:64",
+                            "typeDescriptions": {}
+                          }
+                        },
+                        "id": 41837,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": false,
+                        "kind": "typeConversion",
+                        "lValueRequested": false,
+                        "names": [],
+                        "nodeType": "FunctionCall",
+                        "src": "1438:13:64",
+                        "tryCall": false,
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      ],
+                      "expression": {
+                        "id": 41831,
+                        "name": "_manager",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 41791,
+                        "src": "1407:8:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_UbiquityAlgorithmicDollarManager_$32646",
+                          "typeString": "contract UbiquityAlgorithmicDollarManager"
+                        }
+                      },
+                      "id": 41833,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "lValueRequested": false,
+                      "memberName": "setDollarTokenAddress",
+                      "nodeType": "MemberAccess",
+                      "referencedDeclaration": 32323,
+                      "src": "1407:30:64",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_external_nonpayable$_t_address_$returns$__$",
+                        "typeString": "function (address) external"
+                      }
+                    },
+                    "id": 41838,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "1407:45:64",
+                    "tryCall": false,
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_tuple$__$",
+                      "typeString": "tuple()"
+                    }
+                  },
+                  "id": 41839,
+                  "nodeType": "ExpressionStatement",
+                  "src": "1407:45:64"
+                },
+                {
+                  "assignments": [
+                    41842
+                  ],
+                  "declarations": [
+                    {
+                      "constant": false,
+                      "id": 41842,
+                      "mutability": "mutable",
+                      "name": "_twapOracle",
+                      "nameLocation": "1513:11:64",
+                      "nodeType": "VariableDeclaration",
+                      "scope": 41919,
+                      "src": "1498:26:64",
+                      "stateVariable": false,
+                      "storageLocation": "default",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_contract$_MockTWAPOracle_$39507",
+                        "typeString": "contract MockTWAPOracle"
+                      },
+                      "typeName": {
+                        "id": 41841,
+                        "nodeType": "UserDefinedTypeName",
+                        "pathNode": {
+                          "id": 41840,
+                          "name": "MockTWAPOracle",
+                          "nodeType": "IdentifierPath",
+                          "referencedDeclaration": 39507,
+                          "src": "1498:14:64"
+                        },
+                        "referencedDeclaration": 39507,
+                        "src": "1498:14:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_MockTWAPOracle_$39507",
+                          "typeString": "contract MockTWAPOracle"
+                        }
+                      },
+                      "visibility": "internal"
+                    }
+                  ],
+                  "id": 41861,
+                  "initialValue": {
+                    "arguments": [
+                      {
+                        "arguments": [
+                          {
+                            "hexValue": "3078313030",
+                            "id": 41848,
+                            "isConstant": false,
+                            "isLValue": false,
+                            "isPure": true,
+                            "kind": "number",
+                            "lValueRequested": false,
+                            "nodeType": "Literal",
+                            "src": "1554:5:64",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_rational_256_by_1",
+                              "typeString": "int_const 256"
+                            },
+                            "value": "0x100"
+                          }
+                        ],
+                        "expression": {
+                          "argumentTypes": [
+                            {
+                              "typeIdentifier": "t_rational_256_by_1",
+                              "typeString": "int_const 256"
+                            }
+                          ],
+                          "id": 41847,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "lValueRequested": false,
+                          "nodeType": "ElementaryTypeNameExpression",
+                          "src": "1546:7:64",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_type$_t_address_$",
+                            "typeString": "type(address)"
+                          },
+                          "typeName": {
+                            "id": 41846,
+                            "name": "address",
+                            "nodeType": "ElementaryTypeName",
+                            "src": "1546:7:64",
+                            "typeDescriptions": {}
+                          }
+                        },
+                        "id": 41849,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "kind": "typeConversion",
+                        "lValueRequested": false,
+                        "names": [],
+                        "nodeType": "FunctionCall",
+                        "src": "1546:14:64",
+                        "tryCall": false,
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      },
+                      {
+                        "arguments": [
+                          {
+                            "id": 41852,
+                            "name": "_uAD",
+                            "nodeType": "Identifier",
+                            "overloadedDeclarations": [],
+                            "referencedDeclaration": 41824,
+                            "src": "1570:4:64",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_contract$_MockuADToken_$39568",
+                              "typeString": "contract MockuADToken"
+                            }
+                          }
+                        ],
+                        "expression": {
+                          "argumentTypes": [
+                            {
+                              "typeIdentifier": "t_contract$_MockuADToken_$39568",
+                              "typeString": "contract MockuADToken"
+                            }
+                          ],
+                          "id": 41851,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "lValueRequested": false,
+                          "nodeType": "ElementaryTypeNameExpression",
+                          "src": "1562:7:64",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_type$_t_address_$",
+                            "typeString": "type(address)"
+                          },
+                          "typeName": {
+                            "id": 41850,
+                            "name": "address",
+                            "nodeType": "ElementaryTypeName",
+                            "src": "1562:7:64",
+                            "typeDescriptions": {}
+                          }
+                        },
+                        "id": 41853,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": false,
+                        "kind": "typeConversion",
+                        "lValueRequested": false,
+                        "names": [],
+                        "nodeType": "FunctionCall",
+                        "src": "1562:13:64",
+                        "tryCall": false,
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      },
+                      {
+                        "arguments": [
+                          {
+                            "hexValue": "3078313031",
+                            "id": 41856,
+                            "isConstant": false,
+                            "isLValue": false,
+                            "isPure": true,
+                            "kind": "number",
+                            "lValueRequested": false,
+                            "nodeType": "Literal",
+                            "src": "1585:5:64",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_rational_257_by_1",
+                              "typeString": "int_const 257"
+                            },
+                            "value": "0x101"
+                          }
+                        ],
+                        "expression": {
+                          "argumentTypes": [
+                            {
+                              "typeIdentifier": "t_rational_257_by_1",
+                              "typeString": "int_const 257"
+                            }
+                          ],
+                          "id": 41855,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "lValueRequested": false,
+                          "nodeType": "ElementaryTypeNameExpression",
+                          "src": "1577:7:64",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_type$_t_address_$",
+                            "typeString": "type(address)"
+                          },
+                          "typeName": {
+                            "id": 41854,
+                            "name": "address",
+                            "nodeType": "ElementaryTypeName",
+                            "src": "1577:7:64",
+                            "typeDescriptions": {}
+                          }
+                        },
+                        "id": 41857,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "kind": "typeConversion",
+                        "lValueRequested": false,
+                        "names": [],
+                        "nodeType": "FunctionCall",
+                        "src": "1577:14:64",
+                        "tryCall": false,
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      },
+                      {
+                        "hexValue": "313030",
+                        "id": 41858,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "kind": "number",
+                        "lValueRequested": false,
+                        "nodeType": "Literal",
+                        "src": "1593:3:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_rational_100_by_1",
+                          "typeString": "int_const 100"
+                        },
+                        "value": "100"
+                      },
+                      {
+                        "hexValue": "313030",
+                        "id": 41859,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "kind": "number",
+                        "lValueRequested": false,
+                        "nodeType": "Literal",
+                        "src": "1598:3:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_rational_100_by_1",
+                          "typeString": "int_const 100"
+                        },
+                        "value": "100"
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        },
+                        {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        },
+                        {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        },
+                        {
+                          "typeIdentifier": "t_rational_100_by_1",
+                          "typeString": "int_const 100"
+                        },
+                        {
+                          "typeIdentifier": "t_rational_100_by_1",
+                          "typeString": "int_const 100"
+                        }
+                      ],
+                      "id": 41845,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "lValueRequested": false,
+                      "nodeType": "NewExpression",
+                      "src": "1527:18:64",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_creation_nonpayable$_t_address_$_t_address_$_t_address_$_t_uint256_$_t_uint256_$returns$_t_contract$_MockTWAPOracle_$39507_$",
+                        "typeString": "function (address,address,address,uint256,uint256) returns (contract MockTWAPOracle)"
+                      },
+                      "typeName": {
+                        "id": 41844,
+                        "nodeType": "UserDefinedTypeName",
+                        "pathNode": {
+                          "id": 41843,
+                          "name": "MockTWAPOracle",
+                          "nodeType": "IdentifierPath",
+                          "referencedDeclaration": 39507,
+                          "src": "1531:14:64"
+                        },
+                        "referencedDeclaration": 39507,
+                        "src": "1531:14:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_MockTWAPOracle_$39507",
+                          "typeString": "contract MockTWAPOracle"
+                        }
+                      }
+                    },
+                    "id": 41860,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "1527:75:64",
+                    "tryCall": false,
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_contract$_MockTWAPOracle_$39507",
+                      "typeString": "contract MockTWAPOracle"
+                    }
+                  },
+                  "nodeType": "VariableDeclarationStatement",
+                  "src": "1498:104:64"
+                },
+                {
+                  "expression": {
+                    "arguments": [
+                      {
+                        "arguments": [
+                          {
+                            "id": 41867,
+                            "name": "_twapOracle",
+                            "nodeType": "Identifier",
+                            "overloadedDeclarations": [],
+                            "referencedDeclaration": 41842,
+                            "src": "1650:11:64",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_contract$_MockTWAPOracle_$39507",
+                              "typeString": "contract MockTWAPOracle"
+                            }
+                          }
+                        ],
+                        "expression": {
+                          "argumentTypes": [
+                            {
+                              "typeIdentifier": "t_contract$_MockTWAPOracle_$39507",
+                              "typeString": "contract MockTWAPOracle"
+                            }
+                          ],
+                          "id": 41866,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "lValueRequested": false,
+                          "nodeType": "ElementaryTypeNameExpression",
+                          "src": "1642:7:64",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_type$_t_address_$",
+                            "typeString": "type(address)"
+                          },
+                          "typeName": {
+                            "id": 41865,
+                            "name": "address",
+                            "nodeType": "ElementaryTypeName",
+                            "src": "1642:7:64",
+                            "typeDescriptions": {}
+                          }
+                        },
+                        "id": 41868,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": false,
+                        "kind": "typeConversion",
+                        "lValueRequested": false,
+                        "names": [],
+                        "nodeType": "FunctionCall",
+                        "src": "1642:20:64",
+                        "tryCall": false,
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      ],
+                      "expression": {
+                        "id": 41862,
+                        "name": "_manager",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 41791,
+                        "src": "1612:8:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_UbiquityAlgorithmicDollarManager_$32646",
+                          "typeString": "contract UbiquityAlgorithmicDollarManager"
+                        }
+                      },
+                      "id": 41864,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "lValueRequested": false,
+                      "memberName": "setTwapOracleAddress",
+                      "nodeType": "MemberAccess",
+                      "referencedDeclaration": 32269,
+                      "src": "1612:29:64",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_external_nonpayable$_t_address_$returns$__$",
+                        "typeString": "function (address) external"
+                      }
+                    },
+                    "id": 41869,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "1612:51:64",
+                    "tryCall": false,
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_tuple$__$",
+                      "typeString": "tuple()"
+                    }
+                  },
+                  "id": 41870,
+                  "nodeType": "ExpressionStatement",
+                  "src": "1612:51:64"
+                },
+                {
+                  "assignments": [
+                    41873
+                  ],
+                  "declarations": [
+                    {
+                      "constant": false,
+                      "id": 41873,
+                      "mutability": "mutable",
+                      "name": "_uGov",
+                      "nameLocation": "1728:5:64",
+                      "nodeType": "VariableDeclaration",
+                      "scope": 41919,
+                      "src": "1709:24:64",
+                      "stateVariable": false,
+                      "storageLocation": "default",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_contract$_UbiquityGovernance_$32698",
+                        "typeString": "contract UbiquityGovernance"
+                      },
+                      "typeName": {
+                        "id": 41872,
+                        "nodeType": "UserDefinedTypeName",
+                        "pathNode": {
+                          "id": 41871,
+                          "name": "UbiquityGovernance",
+                          "nodeType": "IdentifierPath",
+                          "referencedDeclaration": 32698,
+                          "src": "1709:18:64"
+                        },
+                        "referencedDeclaration": 32698,
+                        "src": "1709:18:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_UbiquityGovernance_$32698",
+                          "typeString": "contract UbiquityGovernance"
+                        }
+                      },
+                      "visibility": "internal"
+                    }
+                  ],
+                  "id": 41882,
+                  "initialValue": {
+                    "arguments": [
+                      {
+                        "arguments": [
+                          {
+                            "id": 41879,
+                            "name": "_manager",
+                            "nodeType": "Identifier",
+                            "overloadedDeclarations": [],
+                            "referencedDeclaration": 41791,
+                            "src": "1767:8:64",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_contract$_UbiquityAlgorithmicDollarManager_$32646",
+                              "typeString": "contract UbiquityAlgorithmicDollarManager"
+                            }
+                          }
+                        ],
+                        "expression": {
+                          "argumentTypes": [
+                            {
+                              "typeIdentifier": "t_contract$_UbiquityAlgorithmicDollarManager_$32646",
+                              "typeString": "contract UbiquityAlgorithmicDollarManager"
+                            }
+                          ],
+                          "id": 41878,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "lValueRequested": false,
+                          "nodeType": "ElementaryTypeNameExpression",
+                          "src": "1759:7:64",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_type$_t_address_$",
+                            "typeString": "type(address)"
+                          },
+                          "typeName": {
+                            "id": 41877,
+                            "name": "address",
+                            "nodeType": "ElementaryTypeName",
+                            "src": "1759:7:64",
+                            "typeDescriptions": {}
+                          }
+                        },
+                        "id": 41880,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": false,
+                        "kind": "typeConversion",
+                        "lValueRequested": false,
+                        "names": [],
+                        "nodeType": "FunctionCall",
+                        "src": "1759:17:64",
+                        "tryCall": false,
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      ],
+                      "id": 41876,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "lValueRequested": false,
+                      "nodeType": "NewExpression",
+                      "src": "1736:22:64",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_creation_nonpayable$_t_address_$returns$_t_contract$_UbiquityGovernance_$32698_$",
+                        "typeString": "function (address) returns (contract UbiquityGovernance)"
+                      },
+                      "typeName": {
+                        "id": 41875,
+                        "nodeType": "UserDefinedTypeName",
+                        "pathNode": {
+                          "id": 41874,
+                          "name": "UbiquityGovernance",
+                          "nodeType": "IdentifierPath",
+                          "referencedDeclaration": 32698,
+                          "src": "1740:18:64"
+                        },
+                        "referencedDeclaration": 32698,
+                        "src": "1740:18:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_UbiquityGovernance_$32698",
+                          "typeString": "contract UbiquityGovernance"
+                        }
+                      }
+                    },
+                    "id": 41881,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "1736:41:64",
+                    "tryCall": false,
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_contract$_UbiquityGovernance_$32698",
+                      "typeString": "contract UbiquityGovernance"
+                    }
+                  },
+                  "nodeType": "VariableDeclarationStatement",
+                  "src": "1709:68:64"
+                },
+                {
+                  "expression": {
+                    "arguments": [
+                      {
+                        "arguments": [
+                          {
+                            "id": 41888,
+                            "name": "_uGov",
+                            "nodeType": "Identifier",
+                            "overloadedDeclarations": [],
+                            "referencedDeclaration": 41873,
+                            "src": "1830:5:64",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_contract$_UbiquityGovernance_$32698",
+                              "typeString": "contract UbiquityGovernance"
+                            }
+                          }
+                        ],
+                        "expression": {
+                          "argumentTypes": [
+                            {
+                              "typeIdentifier": "t_contract$_UbiquityGovernance_$32698",
+                              "typeString": "contract UbiquityGovernance"
+                            }
+                          ],
+                          "id": 41887,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "lValueRequested": false,
+                          "nodeType": "ElementaryTypeNameExpression",
+                          "src": "1822:7:64",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_type$_t_address_$",
+                            "typeString": "type(address)"
+                          },
+                          "typeName": {
+                            "id": 41886,
+                            "name": "address",
+                            "nodeType": "ElementaryTypeName",
+                            "src": "1822:7:64",
+                            "typeDescriptions": {}
+                          }
+                        },
+                        "id": 41889,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": false,
+                        "kind": "typeConversion",
+                        "lValueRequested": false,
+                        "names": [],
+                        "nodeType": "FunctionCall",
+                        "src": "1822:14:64",
+                        "tryCall": false,
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      ],
+                      "expression": {
+                        "id": 41883,
+                        "name": "_manager",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 41791,
+                        "src": "1787:8:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_UbiquityAlgorithmicDollarManager_$32646",
+                          "typeString": "contract UbiquityAlgorithmicDollarManager"
+                        }
+                      },
+                      "id": 41885,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "lValueRequested": false,
+                      "memberName": "setGovernanceTokenAddress",
+                      "nodeType": "MemberAccess",
+                      "referencedDeclaration": 32335,
+                      "src": "1787:34:64",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_external_nonpayable$_t_address_$returns$__$",
+                        "typeString": "function (address) external"
+                      }
+                    },
+                    "id": 41890,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "1787:50:64",
+                    "tryCall": false,
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_tuple$__$",
+                      "typeString": "tuple()"
+                    }
+                  },
+                  "id": 41891,
+                  "nodeType": "ExpressionStatement",
+                  "src": "1787:50:64"
+                },
+                {
+                  "assignments": [
+                    41894
+                  ],
+                  "declarations": [
+                    {
+                      "constant": false,
+                      "id": 41894,
+                      "mutability": "mutable",
+                      "name": "couponsForDollarsCalculator",
+                      "nameLocation": "1933:27:64",
+                      "nodeType": "VariableDeclaration",
+                      "scope": 41919,
+                      "src": "1901:59:64",
+                      "stateVariable": false,
+                      "storageLocation": "default",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_contract$_MockCouponsForDollarsCalculator_$41770",
+                        "typeString": "contract MockCouponsForDollarsCalculator"
+                      },
+                      "typeName": {
+                        "id": 41893,
+                        "nodeType": "UserDefinedTypeName",
+                        "pathNode": {
+                          "id": 41892,
+                          "name": "MockCouponsForDollarsCalculator",
+                          "nodeType": "IdentifierPath",
+                          "referencedDeclaration": 41770,
+                          "src": "1901:31:64"
+                        },
+                        "referencedDeclaration": 41770,
+                        "src": "1901:31:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_MockCouponsForDollarsCalculator_$41770",
+                          "typeString": "contract MockCouponsForDollarsCalculator"
+                        }
+                      },
+                      "visibility": "internal"
+                    }
+                  ],
+                  "id": 41899,
+                  "initialValue": {
+                    "arguments": [],
+                    "expression": {
+                      "argumentTypes": [],
+                      "id": 41897,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "lValueRequested": false,
+                      "nodeType": "NewExpression",
+                      "src": "1963:35:64",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_creation_nonpayable$__$returns$_t_contract$_MockCouponsForDollarsCalculator_$41770_$",
+                        "typeString": "function () returns (contract MockCouponsForDollarsCalculator)"
+                      },
+                      "typeName": {
+                        "id": 41896,
+                        "nodeType": "UserDefinedTypeName",
+                        "pathNode": {
+                          "id": 41895,
+                          "name": "MockCouponsForDollarsCalculator",
+                          "nodeType": "IdentifierPath",
+                          "referencedDeclaration": 41770,
+                          "src": "1967:31:64"
+                        },
+                        "referencedDeclaration": 41770,
+                        "src": "1967:31:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_MockCouponsForDollarsCalculator_$41770",
+                          "typeString": "contract MockCouponsForDollarsCalculator"
+                        }
+                      }
+                    },
+                    "id": 41898,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "1963:37:64",
+                    "tryCall": false,
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_contract$_MockCouponsForDollarsCalculator_$41770",
+                      "typeString": "contract MockCouponsForDollarsCalculator"
+                    }
+                  },
+                  "nodeType": "VariableDeclarationStatement",
+                  "src": "1901:99:64"
+                },
+                {
+                  "expression": {
+                    "arguments": [
+                      {
+                        "arguments": [
+                          {
+                            "id": 41905,
+                            "name": "couponsForDollarsCalculator",
+                            "nodeType": "Identifier",
+                            "overloadedDeclarations": [],
+                            "referencedDeclaration": 41894,
+                            "src": "2054:27:64",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_contract$_MockCouponsForDollarsCalculator_$41770",
+                              "typeString": "contract MockCouponsForDollarsCalculator"
+                            }
+                          }
+                        ],
+                        "expression": {
+                          "argumentTypes": [
+                            {
+                              "typeIdentifier": "t_contract$_MockCouponsForDollarsCalculator_$41770",
+                              "typeString": "contract MockCouponsForDollarsCalculator"
+                            }
+                          ],
+                          "id": 41904,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "lValueRequested": false,
+                          "nodeType": "ElementaryTypeNameExpression",
+                          "src": "2046:7:64",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_type$_t_address_$",
+                            "typeString": "type(address)"
+                          },
+                          "typeName": {
+                            "id": 41903,
+                            "name": "address",
+                            "nodeType": "ElementaryTypeName",
+                            "src": "2046:7:64",
+                            "typeDescriptions": {}
+                          }
+                        },
+                        "id": 41906,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": false,
+                        "kind": "typeConversion",
+                        "lValueRequested": false,
+                        "names": [],
+                        "nodeType": "FunctionCall",
+                        "src": "2046:36:64",
+                        "tryCall": false,
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      ],
+                      "expression": {
+                        "id": 41900,
+                        "name": "_manager",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 41791,
+                        "src": "2010:8:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_UbiquityAlgorithmicDollarManager_$32646",
+                          "typeString": "contract UbiquityAlgorithmicDollarManager"
+                        }
+                      },
+                      "id": 41902,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "lValueRequested": false,
+                      "memberName": "setCouponCalculatorAddress",
+                      "nodeType": "MemberAccess",
+                      "referencedDeclaration": 32371,
+                      "src": "2010:35:64",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_external_nonpayable$_t_address_$returns$__$",
+                        "typeString": "function (address) external"
+                      }
+                    },
+                    "id": 41907,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "2010:73:64",
+                    "tryCall": false,
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_tuple$__$",
+                      "typeString": "tuple()"
+                    }
+                  },
+                  "id": 41908,
+                  "nodeType": "ExpressionStatement",
+                  "src": "2010:73:64"
+                },
+                {
+                  "expression": {
+                    "arguments": [],
+                    "expression": {
+                      "argumentTypes": [],
+                      "expression": {
+                        "id": 41909,
+                        "name": "vm",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 1817,
+                        "src": "2093:2:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_Vm_$7030",
+                          "typeString": "contract Vm"
+                        }
+                      },
+                      "id": 41911,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "lValueRequested": false,
+                      "memberName": "stopPrank",
+                      "nodeType": "MemberAccess",
+                      "referencedDeclaration": 6565,
+                      "src": "2093:12:64",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_external_nonpayable$__$returns$__$",
+                        "typeString": "function () external"
+                      }
+                    },
+                    "id": 41912,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "2093:14:64",
+                    "tryCall": false,
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_tuple$__$",
+                      "typeString": "tuple()"
+                    }
+                  },
+                  "id": 41913,
+                  "nodeType": "ExpressionStatement",
+                  "src": "2093:14:64"
+                },
+                {
+                  "expression": {
+                    "arguments": [
+                      {
+                        "id": 41916,
+                        "name": "_manager",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 41791,
+                        "src": "2133:8:64",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_UbiquityAlgorithmicDollarManager_$32646",
+                          "typeString": "contract UbiquityAlgorithmicDollarManager"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_contract$_UbiquityAlgorithmicDollarManager_$32646",
+                          "typeString": "contract UbiquityAlgorithmicDollarManager"
+                        }
+                      ],
+                      "id": 41915,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": true,
+                      "lValueRequested": false,
+                      "nodeType": "ElementaryTypeNameExpression",
+                      "src": "2125:7:64",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_type$_t_address_$",
+                        "typeString": "type(address)"
+                      },
+                      "typeName": {
+                        "id": 41914,
+                        "name": "address",
+                        "nodeType": "ElementaryTypeName",
+                        "src": "2125:7:64",
+                        "typeDescriptions": {}
+                      }
+                    },
+                    "id": 41917,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "typeConversion",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "2125:17:64",
+                    "tryCall": false,
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_address",
+                      "typeString": "address"
+                    }
+                  },
+                  "functionReturnParameters": 41788,
+                  "id": 41918,
+                  "nodeType": "Return",
+                  "src": "2118:24:64"
+                }
+              ]
+            },
+            "functionSelector": "7e30ee84",
+            "implemented": true,
+            "kind": "function",
+            "modifiers": [],
+            "name": "helpers_deployUbiquityAlgorithmicDollarManager",
+            "nameLocation": "958:46:64",
+            "parameters": {
+              "id": 41785,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "1004:2:64"
+            },
+            "returnParameters": {
+              "id": 41788,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 41787,
+                  "mutability": "mutable",
+                  "name": "",
+                  "nameLocation": "-1:-1:-1",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 41920,
+                  "src": "1023:7:64",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_address",
+                    "typeString": "address"
+                  },
+                  "typeName": {
+                    "id": 41786,
+                    "name": "address",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "1023:7:64",
+                    "stateMutability": "nonpayable",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_address",
+                      "typeString": "address"
+                    }
+                  },
+                  "visibility": "internal"
+                }
+              ],
+              "src": "1022:9:64"
+            },
+            "scope": 41921,
+            "stateMutability": "nonpayable",
+            "virtual": false,
+            "visibility": "public"
+          }
+        ],
+        "abstract": true,
+        "baseContracts": [
+          {
+            "baseName": {
+              "id": 41771,
+              "name": "Test",
+              "nodeType": "IdentifierPath",
+              "referencedDeclaration": 4979,
+              "src": "835:4:64"
+            },
+            "id": 41772,
+            "nodeType": "InheritanceSpecifier",
+            "src": "835:4:64"
+          }
+        ],
+        "canonicalName": "TestHelper",
+        "contractDependencies": [
+          32646,
+          32698,
+          39420,
+          39507,
+          39568,
+          41770
+        ],
+        "contractKind": "contract",
+        "fullyImplemented": true,
+        "linearizedBaseContracts": [
+          41921,
+          4979,
+          2049,
+          1786
+        ],
+        "name": "TestHelper",
+        "nameLocation": "821:10:64",
+        "scope": 41922,
+        "usedErrors": []
+      }
+    ],
+    "license": "MIT"
+  },
+  "id": 64
+}
