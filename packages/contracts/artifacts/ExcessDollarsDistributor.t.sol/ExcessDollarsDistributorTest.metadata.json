@@ -1039,11 +1039,11 @@
       ]
     },
     "test/dollar/ExcessDollarsDistributor.t.sol": {
-      "keccak256": "0x8b60d378ff4e3d9e5e0340d913e777707f02b47c646349a523f1a81d1d67707c",
+      "keccak256": "0xde084da850f918f8b0d2d5303874263204f647fa7556003a0ca48afb76c0d6fc",
       "license": "MIT",
       "urls": [
-        "bzz-raw://90c30fd70d61fb5e576123dfedc4400b443cdf04e15f9bb8c70d48c42cd50b98",
-        "dweb:/ipfs/QmaeqP3vfsCMG3yra3jJPCFEoAKsdsLR9rfx4XRpTpT6Bp"
+        "bzz-raw://0677baaa8d128789ad0f228ee5e1aff5079cce9e37efaad8480da754e8af4447",
+        "dweb:/ipfs/QmVxkhWqSdgeE6coQQucBj9BNryxCD31BhFiyGqU2cb5UE"
       ]
     },
     "test/helpers/TestHelper.sol": {
