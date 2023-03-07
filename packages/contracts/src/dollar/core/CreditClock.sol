@@ -2,7 +2,7 @@
 pragma solidity 0.8.16;
 
 import "abdk/ABDKMathQuad.sol";
-import "./UbiquityDollarManager.sol";
+import "../old/UbiquityDollarManager.sol";
 
 contract CreditClock {
     using ABDKMathQuad for uint256;

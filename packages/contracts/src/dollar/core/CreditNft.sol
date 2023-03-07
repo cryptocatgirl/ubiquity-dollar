@@ -3,7 +3,7 @@ pragma solidity 0.8.16;
 
 import "../ERC1155Ubiquity.sol";
 import "solidity-linked-list/contracts/StructuredLinkedList.sol";
-import "./UbiquityDollarManager.sol";
+import "../old/UbiquityDollarManager.sol";
 import "../interfaces/ICreditNft.sol";
 
 /// @title A CreditNft redeemable for dollars with an expiry block number
